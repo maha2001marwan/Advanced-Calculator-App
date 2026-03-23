@@ -1,16 +1,58 @@
-# atfaluna_task2
+# 📱 calc_app
 
-A new Flutter project.
+آلة حاسبة متقدمة احترافية باستخدام Flutter  
+Advanced Calculator App built with Flutter
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## ✨ الوصف (Description)
+تطبيق آلة حاسبة متكامل بواجهة حديثة، يدعم:
+- العمليات الحسابية الأساسية والمتقدمة
+- حفظ وعرض سجل العمليات (History)
+- تخصيص الثيمات (Themes)
+- استخدام مكتبة **math_expressions** لحل المعادلات الرياضية
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🚀 طريقة التشغيل (Getting Started)
+1. تأكد من تثبيت [Flutter](https://flutter.dev) على جهازك.
+2. انسخ المستودع:
+   ```bash
+   git clone https://github.com/username/calc_app.git
+ادخل إلى مجلد المشروع:
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+bash
+cd calc_app
+ثبّت الحزم:
+
+bash
+flutter pub get
+شغّل التطبيق:
+
+bash
+flutter run
+📂 هيكل المشروع (Project Structure)
+main.dart → نقطة البداية للتطبيق
+
+calculator_screen.dart → واجهة الآلة الحاسبة
+
+calc_button.dart → تصميم الأزرار
+
+calc_display.dart → شاشة العرض
+
+history_screen.dart → شاشة السجل
+
+calc_controller.dart → منطق التحكم بالعمليات
+
+app_theme.dart → إدارة الثيمات والألوان
+
+🛠️ الاعتمادات (Dependencies)
+get لإدارة الحالة والتنقل
+
+flutter_screenutil (pub.dev in Bing) لدعم الشاشات المختلفة
+
+google_fonts (pub.dev in Bing) لاستخدام خطوط احترافية
+
+shared_preferences (pub.dev in Bing) لحفظ البيانات محليًا
+
+math_expressions (pub.dev in Bing) لحل المعادلات الرياضية
